@@ -1,0 +1,9 @@
+# Always needed:
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# Only needed for main.py (MediaPipe hand-gesture tracking).
+# MediaPipe does not yet ship wheels for every new Python release
+# (e.g. 3.14) -- if `pip install mediapipe` fails, skip it and run
+# main_classic.py instead, which needs only the two packages above.
+mediapipe==0.10.14
